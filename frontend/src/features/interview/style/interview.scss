@@ -1,0 +1,216 @@
+$bg: #0a0d14;
+$card: #121826;
+$panel: #171f2e;
+$hover: #1e2a3f;
+$text: #e7eefc;
+$muted: #8b97a8;
+$accent: #ff2d78;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: $bg;
+  color: $text;
+}
+
+/* PAGE */
+.page {
+  padding: 24px;
+}
+
+/* LAYOUT */
+.shell {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 220px 1fr 260px;
+  gap: 16px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: $card;
+  padding: 16px;
+  border-radius: 14px;
+  height: 90vh;
+  position: sticky;
+  top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content:flex-start;
+  gap: 10px;
+}
+
+.brand {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.navItem {
+  padding: 10px;
+  border-radius: 8px;
+  background: transparent;
+  border: none;
+  color: $muted;
+  text-align: left;
+  cursor: pointer;
+
+  &:hover {
+    background: $panel;
+    color: $text;
+  }
+
+  &.active {
+    background: rgba($accent, 0.15);
+    color: $accent;
+  }
+}
+
+/* BUTTON */
+.btn {
+  padding: 10px;
+  border: none;
+  background: $accent;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* MAIN */
+.main {
+  background: $card;
+  border-radius: 14px;
+  padding: 20px;
+  min-height:fit-content;
+}
+
+.muted {
+  color: $muted;
+  font-size: 13px;
+}
+
+.scoreBox {
+  text-align: center;
+  padding: 10px 14px;
+  background: $panel;
+  border-radius: 12px;
+}
+
+.scoreBox span {
+  font-size: 20px;
+  color: $accent;
+}
+
+/* CARD */
+.card {
+  background: $panel;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.cardHead {
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.qIndex {
+  color: $accent;
+  font-weight: 600;
+}
+
+.cardBody {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  padding: 0 12px;
+  transition: 0.25s ease;
+}
+
+.card.open .cardBody {
+  max-height: 400px;
+  opacity: 1;
+  padding-bottom: 12px;
+}
+
+/* LABELS */
+.label {
+  font-size: 12px;
+  color: $muted;
+}
+
+.label.accent {
+  color: $accent;
+}
+
+/* PANEL */
+.panel {
+  background: $card;
+  border-radius: 14px;
+  padding: 16px;
+  position: sticky;
+  top: 20px;
+  height: 90vh;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 5px 8px;
+  border-radius: 6px;
+}
+
+.tag.high {
+  color: #ff4d4d;
+  background: rgba(255,0,0,0.1);
+}
+
+.tag.medium {
+  color: #f5a623;
+  background: rgba(255,165,0,0.1);
+}
+
+.tag.low {
+  color: #3fb950;
+  background: rgba(0,255,0,0.08);
+}
+
+/* ROADMAP */
+.road {
+  background: $panel;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.roadHead span {
+  color: $accent;
+  font-size: 12px;
+}
+
+.roadHead h4 {
+  margin: 4px 0;
+}
+
+ul {
+  margin: 0;
+  padding-left: 18px;
+  color: $muted;
+}
